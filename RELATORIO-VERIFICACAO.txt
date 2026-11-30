@@ -1,0 +1,18 @@
+RELATÓRIO DE VERIFICAÇÃO ESTÁTICA — ZORTÉA BROWSER
+
+Escopo: inspeção automatizada do manifesto, Gradle e código-fonte. Não é teste de execução.
+
+01. PASSOU — minSdk 19: Compatibilidade mínima declarada com Android 4.4.
+02. PASSOU — Internet permission: Permissão de rede presente.
+03. PASSOU — TV launcher category: Categoria Leanback presente.
+04. PASSOU — Landscape orientation: Atividade configurada em paisagem.
+05. PASSOU — JavaScript + DOM storage: Recursos web básicos habilitados.
+06. PASSOU — Local file access disabled: Acesso a arquivos e conteúdo locais desativado.
+07. PASSOU — Geolocation disabled: Geolocalização desativada.
+08. PASSOU — TLS errors rejected: Erros de certificado TLS são cancelados.
+09. PASSOU — Unknown URL schemes blocked: Esquemas que não sejam HTTP/HTTPS são bloqueados no WebView.
+10. PASSOU — Privacy data clearing: Rotina de limpeza local encontrada.
+
+Resultado: 10/10 verificações estáticas passaram.
+
+Não verificado: compilação APK, instalação, navegação real, login, DRM/streaming, áudio/vídeo, transmissão, desempenho e controle remoto na TV Philco específica.
